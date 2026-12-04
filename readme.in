@@ -1,0 +1,9 @@
+# Sales ETL Pipeline
+
+A beginner-friendly sales ETL project using Python and SQLite.
+
+## Pipeline
+1. Extract sales data from CSV
+2. Transform and clean the records
+3. Load them into a SQLite database
+4. Run basic sales reports
